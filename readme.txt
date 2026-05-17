@@ -37,27 +37,7 @@ web
 
 
 
- modules tables
-    Equipment : Equipment ID	Type	Status	 Capacity	Assigned   Area
-
-    driver_log : Date	Tipper ID	Driver Name	  Trips	 Fuel Used	 Trips per Liter	  Status
-
-    operator_log : Date	  Machine ID	Operator Name	Shift	Hours	Efficiency	 Status
-
-    diesel_log : Date	Opening	Received	Issued	Closing	  Alert
-
-    Attendence : Date	Name	Role	Location	Timestamp
-
-    Maintaance : Machine ID	Last Service Hours	Current Hours	Next Due	Status
-
-    
-    
-Alerts/notification
-Type	Reference	Message
-Diesel	Diesel_Log	Check mismatch
-Machine	Operator_Log	Low efficiency
-Tipper	Driver_Log	Low productivity
-
+ 
     
 
 
